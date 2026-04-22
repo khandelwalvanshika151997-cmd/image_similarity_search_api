@@ -1,0 +1,6 @@
+venv_similarity/
+venv/
+__pycache__/
+*.pyc
+outputs/
+temp/
